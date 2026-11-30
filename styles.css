@@ -457,7 +457,26 @@ h1, h2, h3 {
   background-color: var(--gold);
   border-radius: 1px;
 }
+.field-banner {
+  padding: 4.5rem 0;
+  background-image:
+    linear-gradient(rgba(14, 39, 39, 0.78), rgba(14, 39, 39, 0.85)),
+    url("assets/field-banner.jpg");
+  background-size: cover;
+  background-position: center;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  color: #f1efe7; /* Always light text on this dark-tinted photo */
+}
 
+.field-banner-inner {
+  max-width: 680px;
+}
+
+.field-banner h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: #f1efe7;
+}
 /* Projects Grid */
 .projects-grid {
   display: grid;
