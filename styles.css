@@ -269,7 +269,7 @@ h1, h2, h3 {
       var(--hero-overlay-start) 35%,
       var(--hero-overlay-end) 100%
     ),
-    url("assets/hero-bg.jpg");
+    url("assets/hero-bg.jpeg");
   background-size: cover;
   background-position: center;
 }
@@ -461,7 +461,7 @@ h1, h2, h3 {
   padding: 4.5rem 0;
   background-image:
     linear-gradient(rgba(14, 39, 39, 0.78), rgba(14, 39, 39, 0.85)),
-    url("assets/field-banner.jpg");
+    url("assets/field-banner.jpeg");
   background-size: cover;
   background-position: center;
   border-top: 1px solid var(--border-color);
