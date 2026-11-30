@@ -23,8 +23,9 @@
   --text-secondary: #b9c8c5;
   --border-color: rgba(241, 239, 231, 0.12);
   --shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
- --hero-overlay-start: rgba(14, 39, 39, 0.94);
-  --hero-overlay-end: rgba(14, 39, 39, 0.72);
+--hero-overlay-start: rgba(14, 39, 39, 0.94);
+  --hero-overlay-mid: rgba(14, 39, 39, 0.78);
+  --hero-overlay-end: rgba(14, 39, 39, 0.45);
 }
 
 /* Light Theme (Warm Cream) */
@@ -37,8 +38,9 @@
   --text-secondary: #3b5252;
   --border-color: rgba(14, 39, 39, 0.14);
   --shadow: 0 10px 28px rgba(14, 39, 39, 0.08);
-   --hero-overlay-start: rgba(241, 239, 231, 0.95);
-  --hero-overlay-end: rgba(241, 239, 231, 0.78);
+  --hero-overlay-start: rgba(241, 239, 231, 0.94);
+  --hero-overlay-mid: rgba(241, 239, 231, 0.76);
+  --hero-overlay-end: rgba(241, 239, 231, 0.28);
 }
 
 /* Reset & Base */
@@ -265,13 +267,15 @@ h1, h2, h3 {
   padding: 5.5rem 0 4.5rem;
   background-image:
     linear-gradient(
-      115deg,
-      var(--hero-overlay-start) 35%,
+      105deg,
+      var(--hero-overlay-start) 0%,
+      var(--hero-overlay-mid) 48%,
       var(--hero-overlay-end) 100%
     ),
-    url("assets/hero-bg.jpeg");
+    url("assets/hero-bg.jpg");
   background-size: cover;
   background-position: center;
+  border-bottom: 1px solid var(--border-color);
 }
 
 .hero-grid {
