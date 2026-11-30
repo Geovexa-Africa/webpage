@@ -327,7 +327,8 @@ h1, h2, h3 {
 
 .emblem-card {
   position: relative;
-  background: var(--bg-surface);
+ background: color-mix(in srgb, var(--bg-surface) 82%, transparent);
+  backdrop-filter: blur(10px);
   border: 1px solid var(--border-color);
   border-radius: 20px;
   padding: 2.5rem 2rem;
