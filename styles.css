@@ -272,7 +272,7 @@ h1, h2, h3 {
       var(--hero-overlay-mid) 48%,
       var(--hero-overlay-end) 100%
     ),
-    url("assets/hero-bg.jpg");
+    url("assets/hero-bg.jpeg");
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--border-color);
